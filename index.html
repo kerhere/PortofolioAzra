@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Muhammad Azra Pranan — Portofolio</title>
+<meta name="description" content="Portofolio Muhammad Azra Pranan: videografi, fotografi, editing video, dan desain grafis.">
+<meta name="theme-color" content="#0b0b0e">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- ===== MENU ATAS ===== -->
+<header>
+  <div class="wrap">
+    <a href="#top" class="logo">Azra Pranan<span>.</span></a>
+    <nav>
+      <a href="#video">Video</a>
+      <a href="#foto">Foto</a>
+      <a href="#desain">Desain</a>
+      <a href="#tentang" class="pill">Tentang</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- ===== PEMBUKA ===== -->
+  <div class="wrap hero">
+    <div class="glow" aria-hidden="true"></div>
+    <small>Portofolio</small>
+    <h1 aria-label="Muhammad Azra Pranan"><span class="w"><span style="--i:0">Muhammad</span></span><br><span class="w"><span style="--i:1">Azra</span></span> <span class="w"><span class="g" style="--i:2">Pranan</span></span></h1>
+    <div class="typing" aria-live="polite">Saya seorang <span id="typed">Videografer</span><i class="caret" aria-hidden="true"></i></div>
+    <p>Kreator visual yang menangkap momen lewat video, foto, dan desain. Klik salah satu karya untuk melihatnya lebih besar.</p>
+    <div class="roles">
+      <span>Videografi</span>
+      <span>Fotografi</span>
+      <span>Video Editor</span>
+      <span>Desain Grafis</span>
+    </div>
+    <div class="cta">
+      <a class="btn main" href="#video">Lihat karya ↓</a>
+      <a class="btn" href="#tentang">Tentang saya</a>
+    </div>
+  </div>
+
+  <!-- ===== VIDEO (diisi otomatis oleh js/app.js) ===== -->
+  <section id="video">
+    <div class="wrap">
+      <div class="head"><h2><b>01</b>Video</h2><span id="vcount"></span></div>
+      <div class="loading" id="vloading">Memuat video…</div>
+      <h3 class="sub" id="portHead" hidden>Vertikal <small id="portCount"></small></h3>
+      <div class="grid port" id="portGrid"></div>
+      <h3 class="sub" id="landHead" hidden>Horizontal <small id="landCount"></small></h3>
+      <div class="grid land" id="landGrid"></div>
+    </div>
+  </section>
+
+  <!-- ===== FOTO ===== -->
+  <section id="foto">
+    <div class="wrap">
+      <div class="head"><h2><b>02</b>Foto</h2><span id="pcount"></span></div>
+      <div class="grid sq" id="photoGrid"></div>
+    </div>
+  </section>
+
+  <!-- ===== DESAIN GRAFIS ===== -->
+  <section id="desain">
+    <div class="wrap">
+      <div class="head"><h2><b>03</b>Desain Grafis</h2><span id="dcount"></span></div>
+      <div class="grid sq" id="designGrid"></div>
+    </div>
+  </section>
+
+  <!-- ===== TENTANG ===== -->
+  <section id="tentang" class="about">
+    <div class="wrap">
+      <div class="head"><h2><b>04</b>Tentang</h2></div>
+      <div class="about-box">
+        <div>
+          <h3>Halo, saya Azra.</h3>
+          <p>Muhammad Azra Pranan adalah kreator visual yang bekerja di bidang videografi, fotografi, editing video, dan desain grafis. Ia suka mengubah ide menjadi karya yang rapi, hidup, dan enak dilihat, mulai dari pengambilan gambar sampai hasil akhir.</p>
+          <p>Terbuka untuk proyek video, foto, konten media sosial, dan kebutuhan desain. Silakan hubungi untuk berdiskusi.</p>
+          <!-- Ganti "#" dengan tautan kontak asli, mis. mailto:email@kamu.com atau https://wa.me/62xxxxxxxxxx -->
+          <a class="btn main" href="#">Hubungi saya</a>
+        </div>
+        <ul class="skills">
+          <li><b>Videografi</b><span>Pengambilan gambar untuk acara, konten, dan cerita.</span></li>
+          <li><b>Fotografi</b><span>Foto yang bersih, tajam, dan penuh karakter.</span></li>
+          <li><b>Video Editing</b><span>Potongan, warna, dan ritme yang enak ditonton.</span></li>
+          <li><b>Desain Grafis</b><span>Visual yang jelas dan konsisten untuk berbagai kebutuhan.</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">© <span id="yr"></span> Muhammad Azra Pranan. Semua hak dilindungi.</div>
+</footer>
+
+<!-- ===== LIGHTBOX (jangan dihapus) ===== -->
+<div id="lb" role="dialog" aria-modal="true" aria-label="Penampil media">
+  <button class="x" aria-label="Tutup">×</button>
+  <button class="prev" aria-label="Sebelumnya">‹</button>
+  <button class="next" aria-label="Berikutnya">›</button>
+  <div class="stage"><div id="lbMedia"></div><div class="title" id="lbTitle"></div></div>
+</div>
+
+<!-- Urutan penting: data.js dulu, baru app.js -->
+<script src="js/data.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
