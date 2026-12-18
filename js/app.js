@@ -19,7 +19,7 @@ const VIDEOS = [
   { id: "1ivxJHCgTJLz1m0KtwscqkuMkEyYCX75Z" }, // quality_restoration_20251211175522095.mp4
   { id: "1JaHGddSnz558KmhpnwhDmNo-D3JwOTmr" }, // VID-20251128-WA0020.mp4
   { id: "18CrW203hUd33bvtK0n6oMHbPP98iXWgX" }, // lv_0_20260103153024.mp4
-  { id: "1n_MG-SjK1qRgPR3d9fWK-2iaCiyuYHPU", orient: "l" }, // quality_restoration_20260111094217006.mp4
+  { id: "1n_MG-SjK1qRgPR3d9fWK-2iaCiyuYHPU" }, // quality_restoration_20260111094217006.mp4
   { id: "1auULyhIxTUNOF9ZhK7Z-RIWk3Rom2-3g" }, // quality_restoration_20251206235051273.mp4
   { id: "1sx2_PbHRcbUMZ6Bn8LGSWF_WhZepUttX" }, // 2025-09-06-213708935.mp4
   { id: "1gCaTWG53BJgQbT8fARwBCSFURwt5X5bL" }, // lv_0_20250423150729 (1).mp4
