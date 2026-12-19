@@ -85,10 +85,15 @@ header::after{
 .hero h1{font-size:clamp(2.8rem,9vw,6.4rem);line-height:.98;letter-spacing:-.04em;font-weight:800;margin:26px 0 24px}
 .hero h1 .g{
   font-style:normal;color:transparent;-webkit-background-clip:text;background-clip:text;
-  background-image:linear-gradient(100deg,var(--accent) 0%,var(--accent2) 35%,var(--accent3) 60%,var(--accent) 100%);
-  background-size:250% 100%;animation:shimmer 6s linear infinite;
+  background-image:linear-gradient(90deg,var(--accent) 0%,var(--accent2) 33%,var(--accent3) 66%,var(--accent) 100%);
+  background-size:200% 100%;
+  background-position:0% 50%;
+  animation:shimmer 5s linear infinite;
 }
-@keyframes shimmer{to{background-position:-250% 0}}
+@keyframes shimmer{
+  0%{background-position:0% 50%}
+  100%{background-position:200% 50%}
+}
 .hero p{color:var(--muted);max-width:54ch;font-size:1.08rem}
 .roles{display:flex;flex-wrap:wrap;gap:10px;margin:30px 0 8px}
 .roles span{border:1px solid var(--line);background:rgba(255,255,255,.03);backdrop-filter:blur(6px);padding:9px 18px;border-radius:999px;font-size:.88rem;font-weight:600;transition:.25s}
@@ -149,7 +154,7 @@ section{padding:64px 0}
 .hero h1 .w{display:inline-block;overflow:hidden;vertical-align:top;padding:0 .04em .1em}
 .hero h1 .w>span{display:inline-block;transform:translateY(110%) rotate(4deg);
   animation:wordUp .95s cubic-bezier(.2,.8,.2,1) calc(.15s + var(--i) * .14s) forwards}
-.hero h1 .w>.g{animation:wordUp .95s cubic-bezier(.2,.8,.2,1) calc(.15s + var(--i) * .14s) forwards,shimmer 6s linear infinite}
+.hero h1 .w>.g{animation:wordUp .95s cubic-bezier(.2,.8,.2,1) calc(.15s + var(--i) * .14s) forwards,shimmer 5s linear infinite}
 @keyframes wordUp{to{transform:none}}
 
 /* Teks mengetik: "Saya seorang ..." */
