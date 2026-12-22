@@ -3,119 +3,118 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Mohammad Azra Pranan — Portofolio</title>
-<meta name="description" content="Portofolio Mohammad Azra Pranan: videografi, fotografi, editing video, dan desain grafis.">
-<meta name="theme-color" content="#0b0b0e">
+<title>Muhammad Azra Pranan — Videografer, Fotografer, Editor &amp; Desainer Grafis</title>
+<meta name="description" content="Portofolio videografi, fotografi, editing video, dan desain grafis.">
+<meta name="theme-color" content="#0a0a0a">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/style.css">
 </head>
-<body>
+<body class="has-cur">
 
-<!-- ===== MENU ATAS ===== -->
-<header>
-  <div class="wrap">
-    <a href="#top" class="logo">Azra Pranan<span>.</span></a>
-    <nav>
-      <a href="#video">Video</a>
-      <a href="#foto">Foto</a>
-      <a href="#desain">Desain</a>
-      <a href="#tentang" class="pill">Tentang</a>
-    </nav>
-  </div>
+<div class="cur" id="cur"><span id="curT">Lihat</span></div>
+<div class="prog" id="prog"></div>
+<div class="bgfx" id="bgfx" aria-hidden="true"></div>
+
+<header class="nav">
+  <a class="logo" href="#top" id="logo">Azra Pranan</a>
+  <nav>
+    <a href="#video">Video</a>
+    <a href="#foto">Foto</a>
+    <a href="#desain">Desain</a>
+    <a href="#tentang">Tentang</a>
+    <a href="#kontak" class="keep" id="navContact">Kontak</a>
+  </nav>
 </header>
 
 <main id="top">
+  <!-- ===== HERO ===== -->
+  <section class="hero">
+    <div class="bg" id="heroBg"></div>
+    <div class="veil"></div>
+    <div class="hero-in">
+      <p class="tag" id="roles">Videografer · Fotografer · Editor · Desainer Grafis</p>
+      <h1 aria-label="Muhammad Azra Pranan">
+        <span class="ln"><span style="--i:0" id="nameA">Muhammad</span></span>
+        <span class="ln"><span style="--i:1" id="nameB">Azra Pranan</span></span>
+      </h1>
+      <p class="sub" id="lead">Video, foto, dan desain grafis untuk konten dan promosi, dari pengambilan gambar sampai hasil akhir.</p>
+      <div class="cta-row">
+        <button class="btn main" id="playFeat" data-cur="Putar">▶ Putar video unggulan</button>
+        <a class="btn ghost" href="#video">Lihat semua karya ↓</a>
+      </div>
+    </div>
+    <div class="scroll-hint"><i></i>Scroll</div>
+  </section>
 
-  <!-- ===== PEMBUKA ===== -->
-  <div class="wrap hero">
-    <div class="glow" aria-hidden="true"></div>
-    <small>Portofolio</small>
-    <h1 aria-label="Mohammad Azra Pranan"><span class="w"><span style="--i:0">Mohammad</span></span><br><span class="w"> <span class="w"><span class="g" style="--i:2">Azra</span></span> <span class="w"><span style="--i:1">Pranan</span></span></h1> 
-    <div class="typing" aria-live="polite">Saya seorang <span id="typed">Videografer</span><i class="caret" aria-hidden="true"></i></div>
-    <p>Kreator visual yang menangkap momen lewat video, foto, dan desain. Klik salah satu karya untuk melihatnya lebih besar.</p>
-    <div class="roles">
-      <span>Videografi</span>
-      <span>Fotografi</span>
-      <span>Video Editor</span>
-      <span>Desain Grafis</span>
-    </div>
-    <div class="cta">
-      <a class="btn main" href="#video">Lihat karya ↓</a>
-      <a class="btn" href="#tentang">Tentang saya</a>
-    </div>
+  <div class="marquee" aria-hidden="true">
+    <div class="tr" id="mq"></div>
   </div>
 
-  <!-- ===== VIDEO (diisi otomatis oleh js/app.js) ===== -->
+
+  <!-- ===== VIDEO ===== -->
   <section id="video">
-    <div class="wrap">
-      <div class="head"><h2><b>01</b>Video</h2><span id="vcount"></span></div>
-      <div class="loading" id="vloading">Memuat video…</div>
-      <h3 class="sub" id="portHead" hidden>Vertikal <small id="portCount"></small></h3>
-      <div class="grid port" id="portGrid"></div>
-      <h3 class="sub" id="landHead" hidden>Horizontal <small id="landCount"></small></h3>
-      <div class="grid land" id="landGrid"></div>
+    <div class="wrap sec" style="padding-bottom:0">
+      <div class="sec-h rv"><h2><span class="ln"><span>Video</span></span></h2><small id="vcount"></small></div>
+    </div>
+
+    <div class="pin" id="pin">
+      <div class="sticky">
+        <div class="label"><span>Vertikal · <b id="pc">0</b> video</span><span>Geser ↓ untuk menjelajah</span></div>
+        <div class="track" id="track"></div>
+        <div class="bar"><i id="barI"></i></div>
+      </div>
+    </div>
+
+    <div class="wrap" style="padding-top:70px">
+      <p class="sub-h">Horizontal · <span id="lc">0</span> video</p>
+      <div class="land" id="landGrid"></div>
     </div>
   </section>
 
   <!-- ===== FOTO ===== -->
   <section id="foto">
-    <div class="wrap">
-      <div class="head"><h2><b>02</b>Foto</h2><span id="pcount"></span></div>
-      <div class="grid sq" id="photoGrid"></div>
+    <div class="wrap sec">
+      <div class="sec-h rv"><h2><span class="ln"><span>Foto</span></span></h2><small id="phc"></small></div>
+      <div class="pgrid" id="photoGrid"></div>
     </div>
   </section>
 
-  <!-- ===== DESAIN GRAFIS ===== -->
+  <!-- ===== DESAIN ===== -->
   <section id="desain">
-    <div class="wrap">
-      <div class="head"><h2><b>03</b>Desain Grafis</h2><span id="dcount"></span></div>
-      <div class="grid sq" id="designGrid"></div>
+    <div class="wrap sec">
+      <div class="sec-h rv"><h2><span class="ln"><span>Desain</span></span></h2><small id="dc"></small></div>
+      <div class="dgrid" id="designGrid"></div>
     </div>
   </section>
 
   <!-- ===== TENTANG ===== -->
-  <section id="tentang" class="about">
-    <div class="wrap">
-      <div class="head"><h2><b>04</b>Tentang</h2></div>
-      <div class="about-box">
-        <div>
-          <h3>Halo, saya Azra.</h3>
-          <p>Mohammad Azra Pranan adalah kreator visual yang bekerja di bidang videografi, fotografi, editing video, dan desain grafis. Ia suka mengubah ide menjadi karya yang rapi, hidup, dan enak dilihat, mulai dari pengambilan gambar sampai hasil akhir.</p>
-          <p>Terbuka untuk proyek video, foto, konten media sosial, dan kebutuhan desain. Silakan hubungi untuk berdiskusi.</p>
-          <!-- Ganti "#" dengan tautan kontak asli, mis. mailto:email@kamu.com atau https://wa.me/62xxxxxxxxxx -->
-          <a class="btn main" href="http://wa.me/6287865144624">Hubungi saya</a>
-          <p class="contact-meta">
-            Email: <a href="mailto:Azrasumi7@gmail.com">Azrasumi7@gmail.com</a> ·
-            IG: <a href="https://www.instagram.com/azurawaa/" target="_blank" rel="noopener">@azurawaa</a>
-          </p>
-        </div>
-        <ul class="skills">
-          <li><b>Videografi</b><span>Pengambilan gambar untuk acara, konten, dan cerita.</span></li>
-          <li><b>Fotografi</b><span>Foto yang bersih, tajam, dan penuh karakter.</span></li>
-          <li><b>Video Editing</b><span>Potongan, warna, dan ritme yang enak ditonton.</span></li>
-          <li><b>Desain Grafis</b><span>Visual yang jelas dan konsisten untuk berbagai kebutuhan.</span></li>
-        </ul>
+  <section id="tentang">
+    <div class="wrap about">
+      <h2>Kreator visual<br>dengan <em>fokus</em><br>pada detail.</h2>
+      <div>
+        <div class="ph rv" id="aboutPh" hidden></div>
+        <!-- Paragraf Tentang diisi dari SITE.about di js/data.js -->
+        <div id="aboutText"></div>
+        <div class="sk rv" style="--d:.25s"><span>Videografi</span><span>Fotografi</span><span>Editing video</span><span>Desain grafis</span></div>
       </div>
+    </div>
+  </section>
+
+  <!-- ===== KONTAK ===== -->
+  <section id="kontak" class="contact">
+    <div class="wrap">
+      <h2 class="rv">Mari buat<span>sesuatu bersama.</span></h2>
+      <div class="clinks rv" id="clinks"></div>
     </div>
   </section>
 </main>
 
-<footer>
-  <div class="wrap">© <span id="yr"></span> Mohammad Azra Pranan. Semua hak dilindungi.</div>
-</footer>
+<footer><span>© <span id="yr"></span> <span id="footName">Muhammad Azra Pranan</span></span><a href="#top">Kembali ke atas ↑</a></footer>
 
-<!-- ===== LIGHTBOX (jangan dihapus) ===== -->
-<div id="lb" role="dialog" aria-modal="true" aria-label="Penampil media">
-  <button class="x" aria-label="Tutup">×</button>
-  <button class="prev" aria-label="Sebelumnya">‹</button>
-  <button class="next" aria-label="Berikutnya">›</button>
-  <div class="stage"><div id="lbMedia"></div><div class="title" id="lbTitle"></div></div>
-</div>
-
-<!-- Urutan penting: data.js dulu, baru app.js -->
 <script src="js/data.js"></script>
+<script src="js/core.js"></script>
 <script src="js/app.js"></script>
 </body>
 </html>
