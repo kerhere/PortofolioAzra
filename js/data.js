@@ -1,18 +1,49 @@
 /* =========================================================
-   DATA.JS — daftar karya. Ini file yang paling sering kamu ubah.
-
-   id     = ID file Google Drive, yaitu bagian di antara /d/ dan /view
-            pada tautan file:  drive.google.com/file/d/ID_FILE/view
-   title  = (opsional) judul yang tampil. Kalau dikosongkan, diberi nomor otomatis.
-   orient = (opsional, khusus video) "p" = vertikal, "l" = horizontal.
-            Kalau dikosongkan, dideteksi otomatis dari thumbnail.
-
-   Syarat: semua file di Drive dibagikan sebagai
-           "Siapa saja yang memiliki link" (Pelihat).
-
-   Contoh baris dengan semua opsi:
-   { id: "ABC123", title: "Video Liburan", orient: "p" },
+   DATA.JS — teks, pengaturan, dan daftar karya. File yang paling sering diubah.
    ========================================================= */
+
+/* ---------- TEKS UTAMA ----------
+   Ubah ejaan nama, kalimat pembuka, dan paragraf Tentang di sini.
+   Tulis bagian "about" dengan kata-kata Azra sendiri: mulai dari kapan berkarya,
+   pernah mengerjakan apa, dan alat apa yang dipakai. */
+const SITE = {
+  firstName: "Muhammad",                 // baris pertama nama besar
+  lastName:  "Azra Pranan",              // baris kedua
+  short:     "Azra Pranan",              // nama pendek di menu & footer
+  roles:     "Videografer · Fotografer · Editor · Desainer Grafis",
+  lead:      "Video, foto, dan desain grafis untuk konten dan promosi, dari pengambilan gambar sampai hasil akhir.",
+  about: [
+    "Saya Azra, kreator visual yang bekerja di bidang videografi, fotografi, editing video, dan desain grafis.",
+    "Saya menangani prosesnya dari awal: merekam atau memotret, menyunting, sampai materi siap dipublikasikan.",
+    "Terbuka untuk proyek video, foto, konten media sosial, dan kebutuhan desain."
+  ]
+};
+
+/* ---------- KONTAK, VIDEO UNGGULAN, FOTO PROFIL ---------- */
+
+/* Kontak. Isi yang ada saja; yang kosong ("") tidak ditampilkan.
+   Selama semuanya kosong, menu "Kontak" dan section Kontak disembunyikan.
+   email     : "nama@gmail.com"
+   whatsapp  : kode negara tanpa + dan tanpa 0 di depan, mis. "6281234567890"
+   instagram : username saja tanpa @
+   cv        : tautan CV (link Drive "Siapa saja yang memiliki link") */
+const CONTACT = {
+  email: "Azrasumi7@gmail.com",
+  whatsapp: "6287865144624",
+  instagram: "https://www.instagram.com/azurawaa/",
+  cv: ""
+};
+
+/* Video unggulan di bagian atas. Isi ID video terbaik. Kosongkan ("") untuk
+   memakai video pertama di daftar VIDEOS. */
+const FEATURED = "1bqvj1ZkrgF8SdimieFZpgmcgNKMGRZuz"; // lv_0_20261114120148.mp4
+
+/* Foto Azra untuk bagian Tentang (ID file Drive). Kosongkan ("") kalau belum ada. */
+const PROFILE_PHOTO = "";
+
+/* ---------- DAFTAR KARYA ----------
+   Tambahkan  title: "Judul"  untuk memberi nama. Judul muncul saat kartu disorot,
+   mis. { id: "ABC", title: "Iklan Setiajaya Autocars" }. Tanpa title, kartu tampil polos. */
 
 const VIDEOS = [
   { id: "1a0OJ1q-Uiq_e7UQDWtgNT9ItNCOtaAs1" }, // 1000140951.mp4
